@@ -1,0 +1,4 @@
+mediapipe==0.10.21
+numpy<2
+protobuf>=4.25.3,<5
+opencv-contrib-python<4.12
